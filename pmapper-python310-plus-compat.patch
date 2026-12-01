@@ -7,7 +7,7 @@
 # Setup on a new machine:
 #   1. git clone https://github.com/nccgroup/PMapper.git
 #   2. cd PMapper
-#   3. copy this file into the repo root, then: git apply python313-compat.patch
+#   3. copy this file into the repo root, then: git apply pmapper-python310-plus-compat.patch
 #   4. python3 -m venv venv
 #   5. source venv/bin/activate
 #   6. pip install -e .
