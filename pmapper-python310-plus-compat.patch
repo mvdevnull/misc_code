@@ -1,4 +1,4 @@
-# PMapper Python 3.13 compatibility patch
+# PMapper Python 3.10+ compatibility patch
 #
 # Fixes: ImportError: cannot import name 'Mapping' from 'collections'
 #   (collections.Mapping / MutableMapping were removed in Python 3.10+,
