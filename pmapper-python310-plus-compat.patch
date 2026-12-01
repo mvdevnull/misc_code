@@ -11,6 +11,7 @@
 #   4. python3 -m venv venv
 #   5. source venv/bin/activate
 #   6. pip install -e .
+#   7. After a Python version upgrade, redo steps 4-6 (the venv follows python3)
 #
 # Optional: install graphviz (`dot`) via your OS package manager if you want
 # to use `pmapper visualize`.
